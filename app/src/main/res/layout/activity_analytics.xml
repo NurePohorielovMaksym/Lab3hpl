@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:id="@+id/totalTasksTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" />
+        <TextView android:id="@+id/completedTasksTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" />
+        <TextView android:id="@+id/pendingTasksTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" />
+        <TextView android:id="@+id/highPriorityTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" />
+        <TextView android:id="@+id/overdueTasksTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" />
+        <TextView android:id="@+id/completionRateTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="24sp" android:layout_marginTop="16dp" android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/shareEmailBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Share Report via Email" />
+
+    </LinearLayout>
+</LinearLayout>

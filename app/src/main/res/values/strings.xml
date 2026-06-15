@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Lab3-hpl</string>
+    <string name="new_task">New Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="task_detail">Task Detail</string>
+    <string name="analytics">Analytics</string>
+    <string name="welcome">Welcome</string>
+    <string name="logout">Logout</string>
+
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+
+    <string name="status_done">Done</string>
+    <string name="status_pending">Pending</string>
+    <string name="no_description">No description</string>
+    <string name="no_deadline">No deadline</string>
+    <string name="overdue">Overdue</string>
+    <string name="deadline">Deadline</string>
+    <string name="created_at">Created at</string>
+    <string name="mark_done">Mark Done</string>
+    <string name="mark_pending">Mark Pending</string>
+
+    <string name="delete_confirm_title">Delete Task?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="task_added">Task added</string>
+    <string name="task_updated">Task updated</string>
+    <string name="task_deleted">Task deleted</string>
+
+    <string name="error_empty_title">Title cannot be empty</string>
+    <string name="error_empty_fields">Fields cannot be empty</string>
+    <string name="error_wrong_credentials">Wrong credentials</string>
+
+    <string name="stat_total">Total Tasks</string>
+    <string name="stat_completed">Completed</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_high">High Priority</string>
+    <string name="stat_overdue">Overdue</string>
+    <string name="stat_rate">Completion Rate</string>
+
+    <string name="report_header">Task Analytics Report</string>
+    <string name="report_subject">Task Report</string>
+    <string name="share_via">Share via</string>
+    <string name="notif_channel_name">Task Reminders</string>
+    <string name="notif_channel_desc">Notifications for upcoming task deadlines</string>
+</resources>
