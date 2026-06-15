@@ -29,6 +29,15 @@
             android:layout_gravity="center"
             android:text="No tasks yet!"
             android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnGoAnalytics"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|start"
+            android:layout_margin="16dp"
+            android:text="Open Analytics"
+            android:visibility="visible" />
     </FrameLayout>
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton

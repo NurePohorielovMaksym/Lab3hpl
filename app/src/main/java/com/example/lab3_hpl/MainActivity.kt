@@ -84,6 +84,11 @@ class MainActivity : AppCompatActivity() {
         binding.fab.setOnClickListener {
             startActivity(Intent(this, AddEditTaskActivity::class.java))
         }
+
+        // Analytics button
+        binding.btnGoAnalytics.setOnClickListener {
+            startActivity(Intent(this, AnalyticsActivity::class.java))
+        }
     }
 
     override fun onResume() {
@@ -114,11 +119,10 @@ class MainActivity : AppCompatActivity() {
             .show()
     }
 
-    // ── Level 3: toolbar menu ──────────────────────────────────
     override fun onCreateOptionsMenu(menu: Menu): Boolean {
         menuInflater.inflate(R.menu.main_menu, menu)
         // Only admin sees the Analytics option
-        menu.findItem(R.id.menu_analytics)?.isVisible = true
+        menu.findItem(R.id.menu_analytics)?.isVisible = repo.isAdmin()
         return true
     }
 
